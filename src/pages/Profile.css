@@ -1,0 +1,195 @@
+/* src/pages/Profile.css (Mise à jour pour le design pro et l'édition d'email) */
+
+.profile-page-container {
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    background-color: #f8f8f8; 
+}
+
+/* Le conteneur principal du profil (la carte) */
+.profile-card {
+    background-color: #ffffff;
+    max-width: 800px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); 
+    border: 1px solid #e0e0e0;
+}
+
+/* --- Boutons de Contrôle Globaux --- */
+
+.main-edit-btn {
+    float: right;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.main-edit-btn:hover {
+    background-color: #0056b3;
+}
+
+.edit-actions-header {
+    float: right;
+    margin-bottom: 20px;
+    clear: right; 
+}
+
+
+/* --- En-tête (Photo + Nom) --- */
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eeeeee;
+    margin-bottom: 20px;
+}
+
+.profile-pic-container {
+    position: relative;
+    margin-right: 30px;
+}
+
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #007bff; 
+}
+
+/* Bouton Modifier la photo */
+.upload-btn {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: #007bff;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+    transition: background-color 0.2s;
+    display: flex; 
+    align-items: center;
+}
+
+.upload-btn:hover {
+    background-color: #0056b3;
+}
+
+.upload-btn .material-icons {
+    font-size: 1rem;
+    margin-right: 4px;
+}
+
+.profile-info-header h2 {
+    margin: 0 0 5px 0;
+    color: #333;
+}
+
+
+/* --- Tableau d'informations (Nom Complet, Email) --- */
+
+.info-table-section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    border-left: 4px solid #007bff;
+    padding-left: 10px;
+    margin-bottom: 15px;
+    color: #333;
+    margin-top: 0; 
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px dashed #e9ecef;
+}
+
+.info-label {
+    font-weight: 600;
+    color: #555;
+    width: 30%;
+}
+
+.info-value {
+    width: 65%;
+    text-align: right;
+    color: #343a40;
+}
+
+/* Style des champs de saisie en mode édition */
+.edit-input {
+    width: 65%;
+    padding: 8px 10px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    text-align: right; 
+}
+
+
+/* --- Section Description (Biographie) --- */
+
+.description-section {
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+.user-description {
+    white-space: pre-wrap; 
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.description-textarea {
+    width: 100%; 
+    padding: 10px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    text-align: left; 
+}
+
+/* --- Boutons --- */
+
+.save-btn {
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+.cancel-btn {
+    background-color: #dc3545; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.save-btn:hover, .cancel-btn:hover {
+    opacity: 0.9;
+}

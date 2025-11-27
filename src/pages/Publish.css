@@ -1,0 +1,62 @@
+.publish-container {
+  max-width: 500px; /* réduit la largeur */
+  margin: 20px auto; /* centré verticalement et horizontalement */
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.publish-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 1.5rem;
+}
+
+.publish-form input,
+.publish-form textarea,
+.publish-form select {
+  width: 100%;
+  padding: 10px; /* légèrement plus petit pour compacter */
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  background-color: #fff;
+  color: #333;
+  box-sizing: border-box;
+  transition: all 0.2s;
+}
+
+.publish-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4f46e5;
+  color: #fff;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.publish-button:hover {
+  background-color: #3730a3;
+}
+
+.image-preview {
+  display: flex;
+  gap: 8px; /* réduit un peu l'espace entre images */
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.image-preview img {
+  width: 80px; /* images un peu plus petites */
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}

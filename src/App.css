@@ -1,0 +1,58 @@
+/* Styles mis à jour pour un thème clair et une meilleure disposition */
+
+#root {
+  /* ANCIEN : max-width: 1280px; -> On retire la limite de largeur */
+  /* ANCIEN : margin: 0 auto; -> On laisse le composant Navbar gérer sa propre largeur */
+  
+  /* NOUVEAU : On s'assure que le conteneur principal prend toute la largeur disponible */
+  width: 100%;
+  
+  /* NOUVEAU : On supprime le padding et le text-align par défaut */
+  padding: 0; 
+  text-align: left; /* Aligner le contenu à gauche, plus professionnel */
+  
+  /* Optionnel : Ajout d'un padding horizontal pour que le contenu ne touche pas les bords */
+  /* Nous allons plutôt gérer le padding dans chaque page (AdsList, Publish, etc.) */
+}
+
+
+/* --- Styles des Logos/Démo (Probablement à supprimer si vous n'en avez plus besoin) --- */
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* --- Styles des cartes de démo (Probablement obsolètes) --- */
+
+.card {
+  /* Ce style est probablement obsolète, utilisez plutôt la classe .annonce-card que nous avons définie */
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
